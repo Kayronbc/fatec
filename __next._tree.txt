@@ -1,0 +1,2 @@
+:HL["/fatec/novo-projeto/_next/static/chunks/06wuu0~s9jwtj.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"26L1q5NpllCn7N-y63vUa"}
