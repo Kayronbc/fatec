@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[89243,["/fatec/novo-projeto/_next/static/chunks/0dbhjjzl8qfwv.js","/fatec/novo-projeto/_next/static/chunks/14hrbb~mbftc-.js"],"default"]
+2:I[89243,["/fatec/novo-projeto/_next/static/chunks/0dbhjjzl8qfwv.js","/fatec/novo-projeto/_next/static/chunks/0911vt36caw5o.js"],"default"]
 3:I[97367,["/fatec/novo-projeto/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
 4:"$Sreact.suspense"
 :HL["/fatec/novo-projeto/_next/static/chunks/06wuu0~s9jwtj.css","style"]
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/fatec/novo-projeto/_next/static/chunks/06wuu0~s9jwtj.css","precedence":"next"}],["$","script","script-0",{"src":"/fatec/novo-projeto/_next/static/chunks/14hrbb~mbftc-.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"26L1q5NpllCn7N-y63vUa"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/fatec/novo-projeto/_next/static/chunks/06wuu0~s9jwtj.css","precedence":"next"}],["$","script","script-0",{"src":"/fatec/novo-projeto/_next/static/chunks/0911vt36caw5o.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Ii6nDCrb8NrWHF1RSk8VN"}
 5:null
