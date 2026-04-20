@@ -50,15 +50,15 @@ export default function GameManager() {
     }, [log]);
 
     function startGame() {
-        if (!heroName.trim()) return;
+        const name = heroName.trim() || "Herói";
 
         const newEnemy = generateEnemy();
 
-        setHero((prev) => ({ ...prev, name: heroName }));
+        setHero((prev) => ({ ...prev, name }));
         setEnemy(newEnemy);
 
         setGameStarted(true);
-        addLog(`Um inimigo apareceu: ${newEnemy.name} (${newEnemy.life} HP)`);
+        setLog([`Um inimigo apareceu: ${newEnemy.name} (${newEnemy.life} HP)`]);
     }
 
     function addLog(message) {
@@ -154,7 +154,7 @@ export default function GameManager() {
         const newEnemy = generateEnemy();
 
         setHero({
-            name: heroName || "Herói",
+            name: heroName.trim() || "Herói",
             life: 100,
             maxLife: 100,
             potions: 3,
@@ -177,7 +177,9 @@ export default function GameManager() {
                     value={heroName}
                     onChange={(e) => setHeroName(e.target.value)}
                 />
-                <button onClick={startGame}>Iniciar</button>
+                <button onClick={() => startGame()}>
+                    Iniciar
+                </button>
             </div>
         );
     }
